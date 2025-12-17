@@ -10,7 +10,7 @@ There are several ways of editing your application.
 
 **Use Lovable**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/796a9edb-6214-4dc4-96cb-5005a322be14) and start prompting.
+Simply visit the [Lovable Project](https://lovable.dev/projects/796a9edb-621) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
@@ -62,7 +62,7 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/796a9edb-6214-4dc4-96cb-5005a322be14) and click on Share -> Publish.
+Simply open [https://chic-croquembouche-7b88e8.netlify.app/) and click on Share -> Publish.
 
 ## Can I connect a custom domain to my Lovable project?
 
@@ -70,4 +70,4 @@ Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Read more here: [Setting up a custom domain](https://chic-croquembouche-7b88e8.netlify.app/)
